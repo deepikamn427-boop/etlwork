@@ -1,0 +1,4 @@
+name,id,salary
+deepu,101,120000
+Ajith,102,16655
+kavi,103,65454
